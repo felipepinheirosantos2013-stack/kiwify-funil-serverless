@@ -1,0 +1,8 @@
+﻿[build]
+  command = "echo 'Construção concluída.'"
+  functions = "functions"
+
+[[redirects]]
+  from = "/api/webhook"
+  to = "/.netlify/functions/automacao"
+  status = 200

@@ -1,0 +1,8 @@
+﻿{
+  "name": "funil-final-kiwify",
+  "version": "1.0.0",
+  "description": "Funil de captura (Supabase) e redirecionamento mailto: via Serverless.",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0" 
+  }
+}
